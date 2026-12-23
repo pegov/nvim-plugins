@@ -16,9 +16,6 @@
 [submodule "lualine.nvim"]
 	path = plugins/lualine.nvim
 	url = https://github.com/nvim-lualine/lualine.nvim.git
-[submodule "LuaSnip"]
-	path = plugins/LuaSnip
-	url = https://github.com/L3MON4D3/LuaSnip.git
 [submodule "nvim-web-devicons"]
 	path = plugins/nvim-web-devicons
 	url = https://github.com/nvim-tree/nvim-web-devicons.git
