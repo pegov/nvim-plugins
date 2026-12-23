@@ -19,12 +19,6 @@
 [submodule "LuaSnip"]
 	path = LuaSnip
 	url = https://github.com/L3MON4D3/LuaSnip.git
-[submodule "mini.align"]
-	path = mini.align
-	url = https://github.com/nvim-mini/mini.align.git
-[submodule "nvim-scrollbar"]
-	path = nvim-scrollbar
-	url = https://github.com/petertriho/nvim-scrollbar.git
 [submodule "nvim-web-devicons"]
 	path = nvim-web-devicons
 	url = https://github.com/nvim-tree/nvim-web-devicons.git
@@ -40,12 +34,3 @@
 [submodule "telescope.nvim"]
 	path = telescope.nvim
 	url = https://github.com/nvim-telescope/telescope.nvim.git
-[submodule "vim-fugitive"]
-	path = vim-fugitive
-	url = https://github.com/tpope/vim-fugitive.git
-[submodule "conform.nvim"]
-	path = conform.nvim
-	url = https://github.com/stevearc/conform.nvim.git
-[submodule "compile-mode.nvim"]
-	path = compile-mode.nvim
-	url = https://github.com/ej-shafran/compile-mode.nvim.git
