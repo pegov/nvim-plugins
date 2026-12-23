@@ -1,0 +1,13 @@
+# dir|so-name|more-queries
+tree-sitter-bash|bash
+tree-sitter-c|c|
+tree-sitter-cpp|cpp|c
+tree-sitter-go|go
+tree-sitter-json|json
+tree-sitter-lua|lua
+tree-sitter-markdown/tree-sitter-markdown-inline|markdown_inline
+tree-sitter-markdown/tree-sitter-markdown|markdown|markdown_inline
+tree-sitter-python|python
+tree-sitter-rust|rust
+tree-sitter-typescript/typescript|typescript|ecma
+tree-sitter-typescript/tsx|tsx|ecma,jsx,typescript
