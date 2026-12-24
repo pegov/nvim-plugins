@@ -15,10 +15,10 @@ import sys
 def main() -> int:
     txt_path = sys.argv[1] if len(sys.argv) > 1 else "setup.txt"
 
-    os.makedirs("parsers", exist_ok=True)
+    os.makedirs("parser", exist_ok=True)
     os.makedirs("queries", exist_ok=True)
 
-    parsers_dir = os.path.abspath("parsers")
+    parsers_dir = os.path.abspath("parser")
 
     with open(txt_path, "r") as f:
         lines = f.readlines()
