@@ -64,12 +64,6 @@
 [submodule "tree-sitter/tree-sitter-lua"]
 	path = tree-sitter/tree-sitter-lua
 	url = https://github.com/tree-sitter-grammars/tree-sitter-lua.git
-[submodule "plugins/zdiff.nvim"]
-	path = plugins/zdiff.nvim
-	url = https://github.com/martindur/zdiff.nvim.git
-[submodule "plugins/neogit"]
-	path = plugins/neogit
-	url = https://github.com/NeogitOrg/neogit.git
 [submodule "plugins/diffview-plus.nvim"]
 	path = plugins/diffview-plus.nvim
 	url = https://github.com/dlyongemallo/diffview-plus.nvim.git
