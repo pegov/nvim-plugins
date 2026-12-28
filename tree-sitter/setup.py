@@ -72,6 +72,14 @@ def main() -> int:
             shutil.copytree(src, dst, dirs_exist_ok=True)
             print(f"[copy]  queries/{q}  <-  {src}")
 
+    # queries from nvim-treesitter are not working
+    if so_name == "python":
+        src = os.path.join("tree-sitter-python", "queries")
+        dst = os.path.join("queries", "python")
+
+        shutil.copytree(src, dst, dirs_exist_ok=True)
+        print(f"[copy] tree-sitter-python queries")
+
     return 0
 
 
